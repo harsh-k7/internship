@@ -1,0 +1,19 @@
+[Unit]
+Description=Powertrace Inverted Simulator Service (C++)
+After=network.target
+
+[Service]
+User=root
+
+Restart=always
+RestartSec=5
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=powertrace-inverted-simulator
+
+WorkingDirectory=/home/ubuntu/powertrace-sil/inverted/build
+ExecStart=/home/ubuntu/powertrace-sil/inverted/build/inverted
+
+[Install]
+WantedBy=multi-user.target

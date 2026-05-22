@@ -1,0 +1,7 @@
+{
+    "name": "inverted",
+    "version-string": "1.0.0",
+    "description": "Inverted module for PowerTrace SIL",
+    "dependencies": [
+    ]
+}

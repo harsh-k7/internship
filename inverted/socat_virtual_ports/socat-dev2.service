@@ -1,0 +1,13 @@
+[Unit]
+Description=Socat Virtual Serial Port Pair - dev2
+After=network.target
+
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/bin/socat PTY,link=/dev/ttyS2,raw,echo=0,mode=0666 PTY,link=/dev/ttyV2,raw,echo=0,mode=0666
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
